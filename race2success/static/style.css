@@ -1,0 +1,104 @@
+body{
+  font-family:Arial, sans-serif;
+  color:white;
+  background-color: #9dc3e6;
+}
+form{
+  display:flex;
+  flex-direction:column;
+  width: 200px;
+  margin:auto;
+  padding: lem;
+}
+input[type=text], input[type=password]{
+  padding:0.5em;
+  margin: 0.5em 0;
+  background-color: #4472c4;
+  color:white;
+}
+button{
+  cursor:pointer;
+  padding:0.5em;
+  margin: lem 0;
+}
+::placeholder{
+  color:white;
+  font-style: italic,bold;
+}
+h1{
+  color:black;
+  text-align:center;
+}
+h2{
+  color:black;
+  text-align:center;
+}
+.car_img {
+  position: absolute;
+  border-radius: 8px;
+  left: 7%;
+  top: 10%;
+}
+
+.car_img2 {
+  position: absolute;
+  border-radius: 8px;
+  left: 7%;
+  top: 7%;
+}
+.car_img3 {
+  position: absolute;
+  border-radius: 8px;
+  left: 10%;
+  top: 10%;
+}
+.car_img4{
+  position: absolute;
+  border-radius: 8px;
+  left:25%;
+  top: 25%;
+}
+a:link{
+  color: black;
+}
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+ul {
+    list-style-type: decimal; 
+    background-color: white;
+    border: 5px solid #ccc; 
+    padding: 60px;
+    border-radius: 10px;
+    color: black;
+    
+}
+#leaderboard-container {
+    position: absolute; 
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+ul li {
+    font-size: 20px; 
+}
+
+.bold-item {
+  font-weight: bold !important;
+}
+.gotomain{
+  font-family: sans-serif;
+  font-size: 20px;
+  background-color: #003166;
+  color: #fff;
+  border: 0px;
+  border-radius: 3px;
+  padding: 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  position: absolute;
+  top: 50%;
+  left: 65%;
+}

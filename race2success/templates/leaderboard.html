@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="static/leaderboard.js"></script>
+    <link rel="stylesheet" type="text/css" href="static/style.css">
+  </head>
+  <body>
+    <h1>Leaderboard</h1>
+    <div id="leaderboard-container">
+      <ul>
+        {% for score in usersScore %}
+          <li {% if score == search %}class="bold-item"{% endif %}>{{ score }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <img class="car_img2" src="https://cdn-icons-png.flaticon.com/512/1964/1964630.png" alt="Car Icon" width="200" height="200">
+    <button class="gotomain" onclick="redirectTomain()">Go back to quiz</button>
+  </body>
+</html>

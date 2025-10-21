@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #9dc3e6;
+}
+.car_img3 {
+  position: absolute;
+  animation-name: example;
+  animation-duration: 4s;
+  animation-iteration-count: 3;
+  border-radius: 8px;
+  left: 5%;
+  top: 5%;
+}
+.finish_line{
+  position: absolute;
+  border-radius: 8px;
+  left: 85%;
+  top: 5%;
+}
+.gotoleaderboard{
+  font-family: sans-serif;
+  font-size: 20px;
+  background-color: #003166;
+  color: #fff;
+  border: 0px;
+  border-radius: 3px;
+  padding: 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+#quiz-container {
+    width: 300px;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#question {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#options {
+    margin-bottom: 10px;
+}
+
+#options input[type="radio"] {
+    margin-right: 10px;
+}
+
+#timer {
+  font-size: 30px;
+  font-weight: bold;
+  color: #ed0c0c;
+  margin-bottom: 10px;
+  border: 4px solid #000000;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+
+
+#submit:hover {
+    background-color: #0056b3;
+}
+
+#result {
+    font-size: 16px;
+    font-weight: bold;
+    color: #007bff;
+}
+body{
+  font-size: 20px;
+  font-family: sans-serif;
+  color: #333;
+}
+.question{
+  font-weight: 600;
+}
+.answers {
+    margin-bottom: 20px;
+}
+#submit{
+  font-family: sans-serif;
+  font-size: 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: 0px;
+  border-radius: 3px;
+  padding: 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
